@@ -38,4 +38,4 @@ Travel light and bring necessities like swimming gear, sunblock, and comfortable
 
 **Conclusion**
 
-The above content contains an incomparable combination of luxury, privacy, and the beauty of nature. Looking to celebrate one of the most memorable days of your life or rejuvenate from the hectic routine? These [Overwater Bungalows](https://luxvivotravel.com/destination/cayman-islands) will be a perfect choice for your next holiday.
+The above content contains an incomparable combination of luxury, privacy, and the beauty of nature. Looking to celebrate one of the most memorable days of your life or rejuvenate from the hectic routine? These [**Overwater Bungalows**](https://luxvivotravel.com/destination/cayman-islands) will be a perfect choice for your next holiday.
