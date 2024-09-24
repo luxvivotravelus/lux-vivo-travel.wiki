@@ -12,13 +12,13 @@ Several travel agents and flight companies have special packages for those who a
 
 **Kinds of Vacation Packages from Atlanta**
 
-*** Beach Getaways:** The Caribbean, Mexico, and Florida are top choices to pursue sun and sand vacations with all-inclusive hideaway and beach amenities.
+***Beach Getaways:** The Caribbean, Mexico, and Florida are top choices to pursue sun and sand vacations with all-inclusive hideaway and beach amenities.
 
-*** Adventure Trips:** For the adventurous types, vacation packages are provided for activities such as in the Rockies or Costa Rica, which include a wide range of outdoor activities, including hiking, zip-lining, or snorkelling.
+***Adventure Trips:** For the adventurous types, vacation packages are provided for activities such as in the Rockies or Costa Rica, which include a wide range of outdoor activities, including hiking, zip-lining, or snorkelling.
 
-*** Cultural Tours:** Basically, for those people who love the history and culture of European holidays, city tours and guided tours are a perfect option.
+***Cultural Tours:** Basically, for those people who love the history and culture of European holidays, city tours and guided tours are a perfect option.
 
-*** Family Vacations:** Pre-packaged travel for families includes provisions such as accommodation, tickets for attractions, and transport in one single package, which might encompass Disney World, for instance.
+***Family Vacations:** Pre-packaged travel for families includes provisions such as accommodation, tickets for attractions, and transport in one single package, which might encompass Disney World, for instance.
 
 **Advantages of Paying for Holidays in Advance**
 
