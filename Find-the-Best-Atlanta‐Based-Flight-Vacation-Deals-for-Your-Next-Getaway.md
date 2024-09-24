@@ -18,7 +18,7 @@ Several travel agents and flight companies have special packages for those who a
 
 ***Cultural Tours:** Basically, for those people who love the history and culture of European holidays, city tours and guided tours are a perfect option.
 
-***Family Vacations:** Pre-packaged travel for families includes provisions such as accommodation, tickets for attractions, and transport in one single package, which might encompass Disney World, for instance.
+* **Family Vacations:** Pre-packaged travel for families includes provisions such as accommodation, tickets for attractions, and transport in one single package, which might encompass Disney World, for instance.
 
 **Advantages of Paying for Holidays in Advance**
 
